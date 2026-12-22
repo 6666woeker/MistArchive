@@ -1,0 +1,24 @@
+class=MistArchiveRuleEngine
+test=T01_normal_full_core_evidence_and_chen_gets_ending_A
+result=Success
+test=T02_normal_choice_changes_flag_and_following_event
+result=Success
+test=T03_normal_choices_require_clues_and_clues_change_later_events
+result=Success
+test=T04_boundary_missing_one_core_clue_fails_verification_and_ends_B
+result=Success
+test=T05_boundary_full_evidence_but_wrong_suspect_gets_ending_B
+result=Success
+test=T06_boundary_red_herring_exclusion_conditions
+result=Success
+test=T07_exception_invalid_suspect_or_locked_choice_is_rejected
+result=Success
+test=T08_boundary_stage_transitions_and_restore_helpers
+result=Success
+test=T09_data_integrity_3_scenes_12_nodes_6_clues_2_endings
+result=Success
+test=T10_data_integrity_all_choices_reachable_and_all_clues_collectable
+result=Success
+test=T11_progress_and_scene_helpers
+result=Success
+Tests run: 11, Failure: 0, Error: 0, Pass: 11, Ignore: 0
