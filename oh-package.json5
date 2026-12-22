@@ -1,0 +1,12 @@
+{
+  "modelVersion": "5.0.5",
+  "name": "mistarchive",
+  "version": "1.0.0",
+  "description": "雾隐档案：校园线索推理与多结局探索 App",
+  "dependencies": {
+  },
+  "devDependencies": {
+    "@ohos/hypium": "1.0.21",
+    "@ohos/hamock": "1.0.0"
+  }
+}
